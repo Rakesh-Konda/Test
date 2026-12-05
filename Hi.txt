@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Git (Local Version Control System)
 GitHub (Cloud-based Git Repository Hosting)
 
@@ -13,3 +14,6 @@ git add .
 git commit -m "add commit msg"
 git remote add origin "repo link" 
 git push -u origin main
+=======
+Hi Guys  . Hello
+>>>>>>> ff074d9d635d4a51992dc9973a263ffdbb130ea0
