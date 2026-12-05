@@ -1,1 +1,15 @@
-Hi Guys  .
+Git (Local Version Control System)
+GitHub (Cloud-based Git Repository Hosting)
+
+In Git:
+→ Files are untracked after git init (until added).
+→ Files become staged after git add.
+→ Tracked files become modified/unstaged when edited.
+→ Only staged changes can be committed.
+→ After committing, commits can be pushed to the remote repository (origin).
+
+git init 
+git add .
+git commit -m "add commit msg"
+git remote add origin "repo link" 
+git push -u origin main
