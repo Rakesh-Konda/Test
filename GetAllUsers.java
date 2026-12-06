@@ -20,6 +20,10 @@ public class Employee {
 	}
 	
 	
+public add Emp(){
+
+System.out.println("New Employee Added");
+}
 	
 	
 
